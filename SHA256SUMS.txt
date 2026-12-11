@@ -1,2 +1,2 @@
 240e4776122b4b50085c72a7cd3d33da73ed993036eaf3ec695d337439e5ed65  installGitFIF.dmg
-2e55b3e32fac5b5ef1e95584d4d7353cd3f2229b8cae0c91f05eda923793c249  GitFIFSetup.exe
+786c019e8bbafbae9adf918a94ffd583c4ccee9191b11b9deef3e342fd35ebf0  GitFIFSetup.exe
